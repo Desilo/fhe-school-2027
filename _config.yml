@@ -1,0 +1,12 @@
+title: FHE School 2027
+description: School on Fully Homomorphic Encryption, Republic of Korea, 2027
+author: Ilaria Chillotti & Damien Ligier
+lang: en
+school_name: FHE School 2027
+subtitle: From theory to efficient private AI inference
+where: Republic of Korea
+when: Spring 2027
+announce: More information coming soon
+exclude:
+  - README.md
+  - email_form_template.md   # read into the popup by index.md, not published on its own
